@@ -1,0 +1,4 @@
+lanrelay-update 1
+version 1.0.0
+file lanrelay.exe
+sha256 1f25eec5e715c89da386a140b9a39a92593840bdf65cdb13df9809c16c63275e
